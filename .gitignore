@@ -28,3 +28,6 @@ dist-electron
 release
 .env.local
 .original
+
+# Related projects with their own git remotes (not part of this repo)
+.relations/
